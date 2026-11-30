@@ -8,6 +8,13 @@
       "title": "Attackers Use LLM Agent for Post-Exploitation After Marimo CVE-2026-39987 Exploit",
       "url": "https://thehackernews.com/2026/05/attackers-use-llm-agent-for-post.html"
     },
+    "04b7ae96a2e389a4289c25c40c2e394967e9657eb4c1ea4ee8b01310e668134c": {
+      "notified_at": "2026-11-30T23:58:54.776669Z",
+      "published_at": "2026-11-30T13:01:02Z",
+      "source": "wiz_ai",
+      "title": "Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands",
+      "url": "https://www.wiz.io/blog/wiz-at-reinvent-2026"
+    },
     "10397b1a59d71bb040445a6e6d90900631a5450c373530b813d91068ff0796a8": {
       "notified_at": "2026-11-07T21:24:33.817752Z",
       "published_at": "2026-11-07T00:00:00Z",
@@ -448,6 +455,13 @@
       "source": "ai_incident_database",
       "title": "AI assistant hacks gym website in first known Australian autonomous cyber attack",
       "url": "https://www.abc.net.au/news/2026-08-10/ai-assistant-hacks-gym-website-aus-cyber-attack/107007986"
+    },
+    "b0335b681bec7337ae6f9c80888b9d04e1e0f59065bbea004af33d202caa31d4": {
+      "notified_at": "2026-11-30T23:58:54.776669Z",
+      "published_at": "2026-11-30T16:07:24Z",
+      "source": "wiz_ai",
+      "title": "Closing the Cloud Security Loop: From Detection to Prevention",
+      "url": "https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention"
     },
     "b2e0e221140031e30c802fdb71ceec027eb397c9f4cae834e30453eb078d3d4c": {
       "notified_at": "2026-10-07T17:12:58.242327Z",
