@@ -244,6 +244,7 @@ Supply Chain Vulnerability Profileの主な情報源を以下に示す。有効�
 | `jpcert` | RSS/RDF | 3 | 国内向け運用情報、注意喚起 |
 | `sans_isc` | RSS | 2 | 実観測された攻撃、脆弱性、技術分析 |
 | `cisa_kev` | JSON + `cisa_kev` | 3 | 悪用確認済み脆弱性 |
+| `cloudflare_zero_wire` | RSS | 3 | 重要な脆弱性の影響・悪用状況・対策。通常のスコアで評価し、記事改訂時も同一URLで重複排除する（`stable_feed_ids: false`）。 |
 | `flatt` | HTML + `flatt_blog` | 3 | 国内AppSec、サプライチェーン分析 |
 | `wiz_security` | RSS | 3 | Supply Chain向けWiz Securityタグのクラウド、脆弱性、侵害研究 |
 | `stepsecurity` | RSS | 3 | GitHub Actions、パッケージ侵害 |

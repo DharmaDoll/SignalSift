@@ -16,6 +16,22 @@ def fixture_bytes(name: str) -> bytes:
     return (FIXTURES / name).read_bytes()
 
 
+def test_zero_wire_revisions_share_article_key() -> None:
+    from signalsift.dedupe import article_key
+    from signalsift.fetch import fetch_rss
+    from signalsift.models import load_profile_sources_config
+
+    sources, _ = load_profile_sources_config(FIXTURES.parents[1] / "config/supply_chain_sources.yaml")
+    source = next(source for source in sources.enabled_sources if source.id == "cloudflare_zero_wire")
+    feed = b"""<rss><channel>
+      <item><guid>revision-1</guid><title>Briefing</title><link>https://example.test/a</link></item>
+      <item><guid>revision-2</guid><title>Updated briefing</title><link>https://example.test/a</link></item>
+    </channel></rss>"""
+    transport = httpx.MockTransport(lambda request: httpx.Response(200, content=feed))
+    first, revised = fetch_rss(source, transport=transport)
+    assert article_key(first) == article_key(revised)
+
+
 def test_fetch_bytes_returns_content_and_user_agent() -> None:
     def handler(request: httpx.Request) -> httpx.Response:
         assert request.headers["user-agent"].startswith("SignalSift/")

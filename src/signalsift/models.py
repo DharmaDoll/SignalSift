@@ -71,6 +71,7 @@ class SourceConfig:
     match_summary_chars: int | None = None
     source_filter: SourceFilterConfig | None = None
     notes: str | None = None
+    stable_feed_ids: bool = True
 
 
 @dataclass(frozen=True, slots=True)
@@ -305,6 +306,7 @@ def _parse_source(value: Any, index: int) -> SourceConfig:
         "url",
         "priority",
         "adapter",
+        "stable_feed_ids",
         "match_content",
         "match_summary_chars",
         "source_filter",
@@ -345,6 +347,7 @@ def _parse_source(value: Any, index: int) -> SourceConfig:
         url=url,
         priority=priority,
         adapter=adapter,
+        stable_feed_ids=_require_bool(row.get("stable_feed_ids", True), f"{path}.stable_feed_ids"),
         match_content=_require_bool(
             row.get("match_content", True), f"{path}.match_content"
         ),

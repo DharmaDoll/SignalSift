@@ -345,6 +345,13 @@ sources:
         - product announcement
         - pricing
     notes: Official full-content Atom feed; evaluate normal filters before live delivery.
+  - id: cloudflare_zero_wire
+    name: Cloudflare Radar Zero Wire
+    enabled: true
+    type: rss
+    url: https://radar.cloudflare.com/security/zero-wire/rss
+    priority: 3
+    stable_feed_ids: false
   # - id: jvn
   #   name: JVN / JVN iPedia
   #   enabled: true

@@ -4,7 +4,7 @@ import logging
 import re
 import time
 import unicodedata
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
@@ -94,7 +94,10 @@ def fetch_rss(
     if source.type != "rss":
         raise FetchError(f"source {source.id!r} is not an RSS source")
     fetched = fetch_bytes(source.url, transport=transport)
-    return parse_feed(fetched.content, source_id=source.id)
+    items = parse_feed(fetched.content, source_id=source.id)
+    if source.stable_feed_ids:
+        return items
+    return tuple(replace(item, id=None) for item in items)
 
 
 def parse_feed(content: bytes, *, source_id: str) -> tuple[NormalizedItem, ...]:
