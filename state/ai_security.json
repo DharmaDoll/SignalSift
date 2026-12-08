@@ -169,6 +169,13 @@
       "title": "Loud, Fast, and Everywhere: Anatomy of a Real AI-Driven Cloud Attack",
       "url": "https://www.wiz.io/blog/anatomy-of-ai-driven-cloud-attacks"
     },
+    "42a932701a4803bc129634e7d3eaf81b78b953ca8160e208086c1e8545cc7fb7": {
+      "notified_at": "2026-12-08T21:43:07.786086Z",
+      "published_at": "2026-12-08T19:31:32Z",
+      "source": "microsoft_ai_red_team",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    },
     "4419d4512417cff2f6a7a8d9bbe5d2fd2162ec6a2f29242f831f2f65fb13777d": {
       "notified_at": "2026-09-25T00:17:23.371266Z",
       "published_at": "2026-09-24T00:00:00Z",
@@ -686,6 +693,13 @@
       "source": "wiz_ai",
       "title": "Scan for Good: Using AI to discover and fix high-priority exposures across public services and critical infrastructure",
       "url": "https://www.wiz.io/blog/scan-for-good-critical-ai-exposures"
+    },
+    "efc6285d35e169f0f3fe6bdcfdd6a50513c24ddc798c710c780816c95058475c": {
+      "notified_at": "2026-12-08T21:43:07.786086Z",
+      "published_at": "2026-12-08T14:30:03Z",
+      "source": "wiz_ai",
+      "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+      "url": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways"
     },
     "f8ae06f7df20acce197146db4eb24ee0348669ad58f802ec95af65f3421218cc": {
       "notified_at": "2026-10-05T17:49:43.642724Z",
