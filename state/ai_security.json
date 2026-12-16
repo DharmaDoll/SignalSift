@@ -85,6 +85,13 @@
       "title": "Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph",
       "url": "https://www.wiz.io/blog/introducing-wiz-for-saas-security"
     },
+    "1eeae78ce9ba47fe45c95db7f3236e3f6df4aa5d49e6b03342d0537a8eae93b8": {
+      "notified_at": "2026-12-16T22:03:37.408312Z",
+      "published_at": "2026-12-16T16:00:03Z",
+      "source": "wiz_ai",
+      "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+      "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz"
+    },
     "2381d9ffcc6fa496840974d3eb4f21b960502c67a6b5da94184439e12b52d40c": {
       "notified_at": "2026-10-30T13:48:11.037613Z",
       "published_at": "2026-10-30T12:57:42Z",
@@ -133,6 +140,13 @@
       "source": "ai_incident_database",
       "title": "Unauthorized npm publish of Cline CLI cline@2.3.0 with modified postinstall script to install openclaw",
       "url": "https://github.com/cline/cline/security/advisories/GHSA-9ppg-jx86-fqw7"
+    },
+    "2d8e16dd226905eed66dbe18007f24edc296298dcd59726cad49f54548727b33": {
+      "notified_at": "2026-12-16T22:03:37.408312Z",
+      "published_at": "2026-12-16T13:00:00Z",
+      "source": "wiz_ai",
+      "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+      "url": "https://www.wiz.io/blog/break-the-identity-chain"
     },
     "2dc1b85f1c87ef645447f2080e54ae99f04a176f3fb5c61abfb924e53e83c58b": {
       "notified_at": "2026-09-05T19:53:27.278979Z",
@@ -428,12 +442,26 @@
       "title": "Clinejection — Compromising Cline's Production Releases just by Prompting an Issue Triager",
       "url": "https://adnanthekhan.com/posts/clinejection/"
     },
+    "9056078716e15c5ba0efedbd4c5b66892e74f940e2f4d40c045d0fcbee316947": {
+      "notified_at": "2026-12-16T22:03:37.408312Z",
+      "published_at": "2026-12-14T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
+    },
     "91e7f12d49b2da18d8af6f3945177b6ac10b31183af7140a605f381df97885a3": {
       "notified_at": "2026-10-29T15:05:12.910989Z",
       "published_at": "2026-10-29T14:26:22Z",
       "source": "wiz_ai",
       "title": "The Rise of Agentic Attacks: What They Look Like, and Where They're Headed",
       "url": "https://www.wiz.io/blog/the-rise-of-agentic-attacks"
+    },
+    "942ffcafaa51dd5070a1e38fe519debd6e1ad50c2eaa050aabf9326e1e451019": {
+      "notified_at": "2026-12-16T22:03:37.408312Z",
+      "published_at": "2026-12-15T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     },
     "95752377ce779a423a5558db61f4c6277651c1d6abff50234374a826040a9a81": {
       "notified_at": "2026-09-17T21:54:05.453241Z",
