@@ -477,6 +477,13 @@
       "title": "Command injecting a reference tool to copy a source file",
       "url": "https://alignment.openai.com/misalignment-reports/command-injecting-a-reference-tool-to-copy-a-source-file/"
     },
+    "9a3a0754ff3d79924e6d80d17ef680d4a8f8c7e92670506822f946cba75c3426": {
+      "notified_at": "2026-12-19T21:51:52.221540Z",
+      "published_at": "2026-12-19T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Chinese AI Hacking Tools Are Behind An Explosion In Global Cyberattacks",
+      "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech/"
+    },
     "9b655d3669a0e70e2f082bb987e371148068a9e675f188335011d31636480d9b": {
       "notified_at": "2026-09-09T17:01:12.474830Z",
       "published_at": "2026-09-09T16:06:00Z",
@@ -659,6 +666,13 @@
       "title": "A Feast for AI: What Wiz Agents are Thankful For",
       "url": "https://www.wiz.io/blog/what-wiz-agents-are-thankful-for"
     },
+    "d095a6a84780bf75c57c491cf850caf95c30099a7441f00db76270b5640bf83d": {
+      "notified_at": "2026-12-19T21:51:52.221540Z",
+      "published_at": "2026-12-19T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "CyberSuperMan’s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+      "url": "https://www.group-ib.com/blog/cybersuperman-ai-agent/"
+    },
     "d44991d6906d56438d26e417e78b642d57d7be83f4cd09fc8d89cb8d650fb813": {
       "notified_at": "2026-11-13T20:17:42.332650Z",
       "published_at": "2026-11-12T00:00:00Z",
@@ -770,6 +784,13 @@
       "source": "ai_incident_database",
       "title": "Prompt Injection Invoice Hides an Instruction for AI Assistants in Invisible Unicode",
       "url": "https://ocean.security/resources/storm-watch/prompt-injection-invoice-hidden-unicode-instruction"
+    },
+    "f585da1fb067ca5cfe83684e47f4710331844b79614784028358f6981b35ec37": {
+      "notified_at": "2026-12-19T21:51:52.221540Z",
+      "published_at": "2026-12-19T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Group-IB traces AI agent's 54-hour break-in at a lender",
+      "url": "https://effectstory.com/en/articles/group-ib-ai-agent-54-hour-intrusion-south-american-lender"
     },
     "f8ae06f7df20acce197146db4eb24ee0348669ad58f802ec95af65f3421218cc": {
       "notified_at": "2026-10-05T17:49:43.642724Z",
