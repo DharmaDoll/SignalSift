@@ -792,6 +792,13 @@
       "title": "Group-IB traces AI agent's 54-hour break-in at a lender",
       "url": "https://effectstory.com/en/articles/group-ib-ai-agent-54-hour-intrusion-south-american-lender"
     },
+    "f86bb968b32397d00252088dfe411ec93ebd7915ecd593ea63940e78f2a1df4e": {
+      "notified_at": "2026-12-21T23:25:59.709783Z",
+      "published_at": "2026-12-21T16:48:41Z",
+      "source": "microsoft_ai_red_team",
+      "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
+    },
     "f8ae06f7df20acce197146db4eb24ee0348669ad58f802ec95af65f3421218cc": {
       "notified_at": "2026-10-05T17:49:43.642724Z",
       "published_at": "2026-10-03T00:00:00Z",
