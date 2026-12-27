@@ -183,6 +183,13 @@
       "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
       "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data"
     },
+    "3432192a84e796bc370be2b1332d04b856269167581305d3a56ec95122c8c855": {
+      "notified_at": "2026-12-27T19:24:29.271008Z",
+      "published_at": "2026-12-26T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "An AI-run attack on 25 financial targets cost about $30, Microsoft says",
+      "url": "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+    },
     "36c014459d53fcd4543b0df4a9bd7027b62a941fe672a9d5a714f553c72c4d04": {
       "notified_at": "2026-11-15T20:46:37.947749Z",
       "published_at": "2026-11-15T00:00:00Z",
@@ -826,6 +833,13 @@
       "source": "wiz_ai",
       "title": "How Developers Prevent Production Risk at the Source",
       "url": "https://www.wiz.io/blog/prevent-production-risk-at-code-stage"
+    },
+    "fc64e91327179920e02d80c01ecb26dcc3408ab6b3409ccca34fa60edb022a28": {
+      "notified_at": "2026-12-27T19:24:29.271008Z",
+      "published_at": "2026-12-26T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Microsoft Details Agentic Attack Costs and Operational Failures",
+      "url": "https://www.unite.ai/microsoft-details-agentic-attack-costs-and-operational-failures/"
     },
     "fcbf68df04d12a39f297626f821aa260086b2d279b8030b2ba91e5e1772fbc6f": {
       "notified_at": "2026-11-25T17:46:39.653625Z",
