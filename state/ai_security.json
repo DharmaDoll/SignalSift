@@ -757,6 +757,13 @@
       "title": "Wiz Red Agent Finds Its Way Into Snowflake’s Internal Jira Through a Flaw in a GitHub Copilot–Assisted PR",
       "url": "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug"
     },
+    "e209b622986356adf0341cc7bc42887c1d15fe3c3e5b7a5515eb52011f3a4f6e": {
+      "notified_at": "2026-12-31T21:44:31.317850Z",
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Vimm's Lair: News",
+      "url": "https://vimm.net/news"
+    },
     "e80220791cdcd6cccfdd12c409fdca823f9a6431f1779c0d7c42c98c3b2967aa": {
       "notified_at": "2026-11-02T19:08:06.386544Z",
       "published_at": "2026-11-02T14:00:00Z",
