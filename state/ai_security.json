@@ -1,6 +1,13 @@
 {
   "initial_cutoff_at": "2026-08-13T05:43:48.398735Z",
   "items": {
+    "0236373ef85fe60e48a21082c2ff98a3e30262bfcd9ca042c3f3f3d3eaed5cf6": {
+      "notified_at": "2026-12-31T00:18:25.094369Z",
+      "published_at": "2026-12-30T21:00:00Z",
+      "source": "microsoft_ai_red_team",
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+    },
     "036f00fda83fdc86070fe13db3f8375a95ff02e1210b54c509bef689825734c6": {
       "notified_at": "2026-09-05T19:53:27.278979Z",
       "published_at": "2026-09-04T00:00:00Z",
