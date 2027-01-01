@@ -449,6 +449,13 @@
       "title": "PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet",
       "url": "https://www.wiz.io/blog/php2shell-php-rce"
     },
+    "88fcda048d43205b621c957e6f695e2de69d3fbd89cc36fdb7a3530e48edc979": {
+      "notified_at": "2027-01-01T02:24:26.440187Z",
+      "published_at": "2026-12-31T20:00:00Z",
+      "source": "microsoft_ai_red_team",
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+    },
     "8d6d785fe14ace2620a01898ac360a4a737cc0d2a90c1977545adb1035053966": {
       "notified_at": "2026-10-06T17:52:36.187171Z",
       "published_at": "2026-10-06T13:47:28Z",
