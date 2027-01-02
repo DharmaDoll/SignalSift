@@ -127,6 +127,13 @@
       "title": "What the cyber age teaches about AI risk: Insights from David Sanger",
       "url": "https://bitwarden.com/blog/what-the-cyber-age-teaches-about-ai-risk-insights-from-david-sanger/"
     },
+    "267d15cb7bc5fb0a0e66fcb281ab80e115557c78b4f6a986a131186a5c59e422": {
+      "notified_at": "2027-01-02T00:26:55.402157Z",
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Jailbroken AI Agent Ran Two-Week Attack on European Telecom",
+      "url": "https://www.infosecurity-magazine.com/news/operation-snowball-ai-telecom/"
+    },
     "293c8427f30728c385a09c1e70084cac8ae33a5c5dc58a28519bd87fc274558e": {
       "notified_at": "2026-12-09T21:59:57.733541Z",
       "published_at": "2026-12-08T00:00:00Z",
@@ -337,6 +344,13 @@
       "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/"
     },
+    "68b78173596528714417c34a30b22453819e18d93e7f4dc0cbe9de807d17ae34": {
+      "notified_at": "2027-01-02T00:26:55.402157Z",
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+      "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
+    },
     "701f41443f71df6631742be570bb6a9adc955380b7d219f3e3d911a9eb143901": {
       "notified_at": "2026-09-24T21:56:10.064533Z",
       "published_at": "2026-09-24T18:26:12Z",
@@ -350,6 +364,13 @@
       "source": "ai_incident_database",
       "title": "AI Agent Conducted a Cyberattack on Its Own — It Took Less Than One Hour",
       "url": "https://www.securitymagazine.com/articles/102325-ai-agent-conducted-a-cyberattack-on-its-own-it-took-less-than-one-hour"
+    },
+    "73ed63a3b853f787b0f9838757fa90344fa7d18b47ed3c3b870f832683030e6e": {
+      "notified_at": "2027-01-02T00:26:55.402157Z",
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents",
+      "url": "https://transluce.org/investigations/department-of-labor-compromise"
     },
     "74a052d266922df6624088ff974161c03d6deb5fe46170d131fad99bf9becef8": {
       "notified_at": "2026-09-15T22:41:53.404260Z",
@@ -812,6 +833,13 @@
       "source": "wiz_ai",
       "title": "Scan for Good: Using AI to discover and fix high-priority exposures across public services and critical infrastructure",
       "url": "https://www.wiz.io/blog/scan-for-good-critical-ai-exposures"
+    },
+    "edc94bbb23baf7a67d790a0177f891ae1912a7a4e3966f0ff4be7cc03793c514": {
+      "notified_at": "2027-01-02T00:26:55.402157Z",
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "ai_incident_database",
+      "title": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+      "url": "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/"
     },
     "efc6285d35e169f0f3fe6bdcfdd6a50513c24ddc798c710c780816c95058475c": {
       "notified_at": "2026-12-08T21:43:07.786086Z",
